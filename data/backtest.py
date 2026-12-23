@@ -1,7 +1,7 @@
 """Did a company's last filing say anything about its next one?
 
 Compares five ways of choosing a planning day on the same pairs of consecutive filings
-and writes app/public/backtest.json. Claims and thresholds were fixed in SPEC.md before measuring.
+and writes app/public/backtest.json. Claims and thresholds were fixed in the plan before measuring.
 """
 
 import json

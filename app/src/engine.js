@@ -1,5 +1,5 @@
 // Cash gap and payment-ask search. Pure functions, integer pence, whole days.
-// Rules follow SPEC.md "계산 규칙" 1-11. Day 0 is the day work starts.
+// Rules 1-11 were written down before the code. Day 0 is the day work starts.
 
 export const TERM_CHOICES = [7, 14, 21, 30, 45, 60];
 export const MAX_SPLITS = 4;
