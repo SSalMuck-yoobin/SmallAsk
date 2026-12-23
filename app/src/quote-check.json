@@ -1,0 +1,6 @@
+{
+  "readOn": "2026-12-23",
+  "reader": "AI assistant (Claude), one pass",
+  "deposit": { "read": 76, "onTopic": 74, "offTopicReports": [118807, 116789] },
+  "sample": { "read": 50, "onTopic": 49, "offTopicReports": [115593] }
+}
